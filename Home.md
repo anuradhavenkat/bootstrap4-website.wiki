@@ -29,7 +29,7 @@ The following are the steps to create a simple single page business web page usi
 </html>
 ```
 
-2. Change the title to `Home Page`.
+2. Change `shrink-to-fit=no">` to `shrink-to-fit=yes">`. Change the title to `Home Page`.  
 3. Remove `<h1>Hello, world!</h1>` and add a navigation bar which contains links to various sections of the page. 
 ```
 <header id="home">
@@ -72,7 +72,7 @@ The following are the steps to create a simple single page business web page usi
     </header>
 ``` 
 
-3. Add a jumbotron section below the navigation bar. 
+4. Add a jumbotron section below the navigation bar. 
 ```
 <!-- Begin page content -->
 	 <main role="main">
@@ -86,7 +86,7 @@ The following are the steps to create a simple single page business web page usi
         </div>
       </div>
 ```
-4. Add different sections to the page.
+5. Add different sections to the page.
 ```
 	  <div id="products" class="container-fluid">
           <div class="container">
@@ -124,7 +124,7 @@ The following are the steps to create a simple single page business web page usi
     </main>
 ```
 
-4. Add a footer section.
+6. Add a footer section.
 
 ```
 <footer class="footer paddTop bg-light">
@@ -156,7 +156,7 @@ toYear.innerHTML = (new Date()).getFullYear(); </script> Anvean Technologies Pvt
       </footer>
 ```
 
-5. Create main.css which contains a few styles and colors.
+7. Create main.css which contains a few styles and colors under css directory.
 ```
 .nav-bgcolor {
 background-color: #4db3e9;
@@ -175,5 +175,9 @@ background-color: #2b73b3;
 background-color: #eee;
 }
 ``` 
+8. Add main.css link to index.html.
+`
+<link href="./css/main.css" rel="stylesheet">
+`
 
 Feel free to change the css file to change the style and color of the page to suite your need.
