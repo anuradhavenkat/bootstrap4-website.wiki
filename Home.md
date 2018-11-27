@@ -176,8 +176,8 @@ background-color: #eee;
 }
 ``` 
 8. Add main.css link to index.html.
-`
+```
 <link href="./css/main.css" rel="stylesheet">
-`
+```
 
 Feel free to change the css file to change the style and color of the page to suite your need.
