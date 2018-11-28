@@ -35,7 +35,7 @@ The following are the steps to create a simple single page business web page usi
 <header id="home">
     <!-- Fixed navbar -->
       <nav class="navbar navbar-expand-md navbar-dark fixed-top nav-bgcolor">
-        <a class="navbar-brand" href="#">Anvean Technologies</a>
+        <a class="navbar-brand" href="#">Company Name</a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -80,7 +80,7 @@ The following are the steps to create a simple single page business web page usi
       <!-- Main jumbotron for a primary marketing message or call to action -->
       <div class="jumbotron jumbo-bgcolor text-light">
         <div class="container">
-          <h1 class="display-3">Anvean Technologies!</h1>
+          <h1 class="display-3">Your Company Name!</h1>
           <p>Donec id elit non mi porta gravida at eget metus. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus. Etiam porta sem malesuada magna mollis euismod. Donec sed odio dui.</p>
           <p><a class="btn btn-primary btn-lg" href="#" role="button">Learn more &raquo;</a></p>
         </div>
@@ -136,7 +136,7 @@ The following are the steps to create a simple single page business web page usi
         <p>&copy; 2017-<span id="toYear"></span>
 		
 		<script> toYear = document.getElementById("toYear");
-toYear.innerHTML = (new Date()).getFullYear(); </script> Anvean Technologies Pvt. Ltd. 
+toYear.innerHTML = (new Date()).getFullYear(); </script> Company Name 
 		All rights reserved.
 		</div>
 		<div class="col-md-6">
